@@ -11,7 +11,7 @@ A test rig that determines the torque constant of a DC motor, with NI DAQ acquis
 
 The torque constant $K_t$ relates a DC motor's output torque to its armature current:
 
-$$\tau = K_t \, i$$
+$$\tau = K_t i$$
 
 Measuring torque and current together over a range of loads gives $K_t$ as the slope of the torque–current line.
 
